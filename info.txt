@@ -1,0 +1,7 @@
+TO run :
+
+1) streamlit run app.py  
+
+(if error occured do )
+
+2)python -m streamlit run app.py
